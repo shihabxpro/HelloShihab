@@ -2,6 +2,9 @@
 
 Jetpack Compose (Material 3) দিয়ে বানানো একটা ছোট্ট অ্যাপ। বাটন টিপলে বাংলা/ইংরেজি গ্রিটিং বদলায়।
 
+Repo: https://github.com/shihabxpro/HelloShihab
+GitHub Actions-এ সফল বিল্ড: run `48951940394` (APK artifact: `hello-shihab-debug`)।
+
 ## ফোনে (AndroidIDE) বিল্ড
 
 1. AndroidIDE-তে **Open Project** দিয়ে `HelloShihab` ফোল্ডার খুলুন।
