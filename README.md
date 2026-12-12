@@ -20,5 +20,5 @@ Jetpack Compose (Material 3) দিয়ে বানানো একটা ছো
 
 ## versions
 
-- Kotlin 1.9.24 · Compose Compiler 1.5.15 · Compose BOM 2024.06.00
+- Kotlin 1.9.25 · Compose Compiler 1.5.15 · Compose BOM 2024.06.00
 - AGP 8.3.2 · Gradle 8.4 · compileSdk 34 · minSdk 24 · JDK 17
